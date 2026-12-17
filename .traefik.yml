@@ -1,0 +1,7 @@
+displayName: "Block Referer"
+type: middleware
+import: github.com/nicjansma/traefik-plugin-blockreferer
+summary: "Block requests based on the Referer header (403 Forbidden) using regular expressions."
+testData:
+  regex:
+    - "^https?://(?:www\\.)?example\\.com\\.(?:[:/]|$)"
